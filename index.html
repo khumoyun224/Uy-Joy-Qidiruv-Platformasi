@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uy-Joy Qidiruv Platformasi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+
+  <!-- 🔹 Navbar -->
+  <nav>
+    <h1>🏠 Uy-Joy Platformasi</h1>
+    <ul>
+      <li><a href="#search">Qidiruv</a></li>
+      <li><a href="#list">Uylar</a></li>
+      <li><a href="#map">Xarita</a></li>
+      <li><a href="#bio">Bio</a></li>
+      <li><a href="#contact">Aloqa</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🔹 Qidiruv -->
+  <section id="search" class="search">
+    <h2>🔍 Uy qidirish</h2>
+    <div class="filter-box">
+      <input type="number" id="minPrice" placeholder="Min narx">
+      <input type="number" id="maxPrice" placeholder="Max narx">
+      <button onclick="filterHouses()">Filterlash</button>
+    </div>
+  </section>
+
+  <!-- 🔹 Uylar ro‘yxati -->
+  <section id="list" class="list">
+    <h2>📋 Uylar ro‘yxati</h2>
+    <div id="houseList" class="house-cards"></div>
+  </section>
+
+  <!-- 🔹 Xarita -->
+  <section id="map" class="map">
+    <h2>🗺️ Xarita</h2>
+    <div id="mapid"></div>
+  </section>
+
+  <!-- 🔹 Bio -->
+  <section id="bio" class="bio">
+    <h2>📖 Loyiha Bio</h2>
+    <p>
+      Ushbu loyiha uy topish jarayonini soddalashtirish, xaritadan ko‘rish va foydalanuvchi uchun qulay qidiruv tizimi yaratish maqsadida ishlab chiqilgan. 
+      Kelajakda uni kengaytirib, real vaqt rejimida yangi uylarni qo‘shish ham rejalashtirilgan.
+    </p>
+  </section>
+
+
+  <!-- 🔹 Aloqa -->
+  <section id="contact" class="contact">
+    <h2>📞 Aloqa</h2>
+    <p><strong>📍 Manzil:</strong> Toshkent shahri, Amir Temur ko‘chasi 15</p>
+    <p><strong>📧 Email:</strong> <a href="mailto:info@uyjoy.uz">info@uyjoy.uz</a></p>
+    <p><strong>📱 Telefon:</strong> <a href="tel:+998901234567">+998 90 123 45 67</a></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
